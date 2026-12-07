@@ -1,0 +1,25 @@
+# Credenciais (use config.example.json como modelo)
+config.json
+.env
+
+# Bancos de dados e backups
+*.db
+backups/
+
+# Build / executáveis
+build/
+dist/
+_internal/
+*.exe
+unins000.dat
+instalador.iss
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporários e arquivos gerados
+.session_temp
+orcamento.pdf
+requisicao.pdf
+.vscode/
