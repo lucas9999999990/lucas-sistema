@@ -28,11 +28,6 @@ Sistema desktop completo para gestão de uma loja de autopeças, desenvolvido em
 - Google Gemini API (assistente de IA)
 - PyInstaller (geração do executável para Windows)
 
-## 📸 Telas
-
-<!-- Adicione aqui capturas de tela do sistema, por exemplo: -->
-<!-- ![Tela de vendas](imagens/vendas.png) -->
-
 ## ▶️ Como executar
 
 1. Clone o repositório:
